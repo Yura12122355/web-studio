@@ -9,6 +9,7 @@
   --second-font:"Raleway", sans-serif ;
   --main-font:"Roboto",sans-serif;
   --logo-color: #000000;
+--icon-color:#AFB188;
 }
 body{
   font-family:var(--main-font);
@@ -227,8 +228,30 @@ background-image: url(../images/clock.png);
 .team-worker{
   font-size: 16px;
   color: var(--text-color);
+
 }
 
+.team-media{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 16px;
+  justify-content: center;
+}
+
+.team-media_icon:hover{
+  fill: var(--bg-color);
+  background-color: var(--accent-color) ;
+}
+
+.team-media_icon{
+  width: 20px;
+  height: 20px;
+  padding: 12px ;
+  border-radius: 50px;
+
+  fill: var(--icon-color);
+}
 .footer{
   background-color: var(--bg-footer-color);
  
@@ -277,9 +300,7 @@ padding-bottom: 34px;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 30px;
- 
 
-  
 }
 
 .projects-logo-btn{
