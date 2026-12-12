@@ -379,6 +379,47 @@ padding-bottom: 34px;
   background-color: var(--bg-footer-color);
  
 }
+.footer-social_list{
+  display: flex;
+  justify-content: center;
+gap: 20px;
+}
+
+.footer-title{
+  letter-spacing: 0.03;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-second-color);
+  padding-bottom: 20px;
+}
+
+
+
+
+.footer-social_icon{
+  width: 20px;
+  height: 20px;
+
+  fill: var(--accent-second-color);
+  
+}
+
+
+
+
+.footer-social_link{
+  background-color: var(--accent-second-color);
+  opacity: 0.1;
+  width: 44px;
+  height: 44px;
+  border-radius: 50px ;
+  display: flex;
+}
+
+.footer-container{
+  display: flex;
+  gap: 70px;
+}
 
 .footer-logo{
   color: var(--accent-second-color);
@@ -386,8 +427,13 @@ padding-bottom: 34px;
   letter-spacing: 0.03em;
   font-weight: 700;
   font-family: var(--second-font);
+
 }
 
+
+.footer-list{
+  margin-top: 20px;
+}
 .footer-logo span{
   color: var(--accent-color);
 }
